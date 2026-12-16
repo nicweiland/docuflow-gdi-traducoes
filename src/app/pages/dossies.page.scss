@@ -1,0 +1,53 @@
+.busca-campo {
+  .busca {
+    width: 220px;
+  }
+}
+
+.prog {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 4px;
+  max-width: 150px;
+
+  .progresso {
+    flex: 1;
+  }
+
+  .muted {
+    font-size: var(--fs-xs);
+  }
+}
+
+.parado {
+  margin-left: 6px;
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-medium);
+  color: var(--bad);
+}
+
+.table td {
+  white-space: nowrap;
+}
+
+.atividade {
+  max-width: 220px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+@media (max-width: 700px) {
+  .busca-campo {
+    flex: 1 1 100%;
+
+    .busca {
+      width: auto;
+    }
+  }
+
+  .parado {
+    display: none;
+  }
+}

@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/DocuFlow.Api/DocuFlow.Api.csproj" />
+    <Project Path="src/DocuFlow.Domain/DocuFlow.Domain.csproj" />
+    <Project Path="src/DocuFlow.Infrastructure/DocuFlow.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/DocuFlow.Tests/DocuFlow.Tests.csproj" />
+  </Folder>
+</Solution>

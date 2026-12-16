@@ -1,0 +1,18 @@
+.filtros .busca {
+  width: 240px;
+}
+
+.acao {
+  text-align: right;
+  white-space: nowrap;
+}
+
+@media (max-width: 700px) {
+  .filtros label:first-child {
+    flex: 1 1 100%;
+
+    .busca {
+      width: auto;
+    }
+  }
+}
