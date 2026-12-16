@@ -1,0 +1,77 @@
+:root {
+  /* Superfícies */
+  --bg: #f7f7f4;
+  --surface: #ffffff;
+  --surface-muted: #fbfbf9;
+  --hover: #f2f2ee;
+  --selected: #ebebe5;
+
+  /* Bordas */
+  --line: #e5e4de;
+  --line-soft: #eeede8;
+  --line-strong: #d2d1c9;
+
+  /* Texto */
+  --text: #252a2e;
+  --text-2: #777f85;
+  --text-3: #a5abaf;
+
+  /* Destaque (ação principal) */
+  --accent: #376c68;
+  --accent-hover: #2d5754;
+  --accent-soft: #e7efee;
+  --accent-ring: rgb(55 108 104 / 0.3);
+
+  /* Navegação lateral */
+  --nav-bg: #202b36;
+  --nav-hover: #2a3642;
+  --nav-active: #2f3c49;
+  --nav-line: #2f3b47;
+  --nav-text: #aab4bd;
+  --nav-text-strong: #ffffff;
+
+  /* Semântica de status */
+  --ok: #3f6b4f;
+  --warn: #a97c1f;
+  --bad: #a4453a;
+  --info: #8a949b;
+  --dot-ok: var(--ok);
+  --dot-warn: var(--warn);
+  --dot-bad: var(--bad);
+  --dot-info: var(--info);
+  --danger: var(--bad);
+
+  /* Tipografia */
+  --font-body: 'Inter Variable', 'Segoe UI', system-ui, sans-serif;
+  --font-mono: 'IBM Plex Mono', Consolas, monospace;
+  --fs-2xs: 10.5px;
+  --fs-xs: 11px;
+  --fs-sm: 12px;
+  --fs-base: 13px;
+  --fs-md: 14px;
+  --fs-lg: 16px;
+  --fs-xl: 20px;
+  --fw-regular: 400;
+  --fw-medium: 500;
+  --fw-semibold: 600;
+
+  /* Espaçamento */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+
+  /* Forma */
+  --radius-sm: 3px;
+  --radius: 4px;
+  --radius-lg: 6px;
+
+  /* Elevação */
+  --shadow-pop: 0 6px 20px rgb(32 43 54 / 0.12), 0 0 0 1px rgb(32 43 54 / 0.04);
+
+  /* Layout */
+  --sidebar-w: 216px;
+  --header-h: 48px;
+}
